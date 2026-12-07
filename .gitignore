@@ -7,3 +7,8 @@ build/
 coverage/
 *.log
 .DS_Store
+
+# Local machine-specific dev setup (absolute paths + local demo credentials)
+.vscode/
+scripts/
+.pgdata/
